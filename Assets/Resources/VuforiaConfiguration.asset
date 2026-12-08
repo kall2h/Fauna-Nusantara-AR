@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: VuforiaConfiguration
   m_EditorClassIdentifier: 
   vuforia:
-    vuforiaLicenseKey: 
+    vuforiaLicenseKey: Adlfo8j/////AAABmWq16WZbX0Ktpq8ehkl3iEgwaeH0cDPRk9YgiS4hEbeh3j2PVnTM4MQC+h8DYDa9lIvZiC2/Z2EjxF/GIhGhFqKn5lAdUVvCAXDsSGdj3YkQt81NNIhsj3PouPr9IIE+7UvhsRfo9JsuNq216rs4GcJCf2Aa69ciBJpUm0TSYaiSYr6fe7+Ob1F85Ech4O6lqZWO6OAKS05nqku6iC4lz6hk1oHoyB8upsNH8Wg0RHwIUhQ/V6Mp+QXcW9sLrK1JocHxPMTuWtFG7GDd9rUdWh+MJQjNO+XudlOooI7sit/R2caH09zzluttawy0WbqJiWRfTM7PbBT6baQgIt4kqMavexURYBaRQujE+/aevaLv
     ufoLicenseKey: QVpiQndkYi8vLy8vQUFBQUtBeDVsKzNXbjBaTHE1aHNyYVIvdjYxeXMwU3o5bEQ1R0ZRTXkxaUg0WXNobktmTmFCb013UW1xUUFyajdPVzR1cmJkVVR6aUdNQlNHMGJtbURQU3pGcFJlU1llZmsvb2RPZFNENmVLUlFlZjNBaGhwTk5mK3VlRDM0Vy9FaDVQZ2xiQWlIaW5JTmlPa0xOUEdqVWU4a3lkbTdCQ1ZvWXNFNVp2eXJFVXJsU0dXTnBPK01RM2MxZE96bzM3VEU2SE1MSExKNm1zdVFmOUtBQ2xSVWdPTlNGU0lYUStXTzc5THhwei81bmptSTZibWV3YTJmVEUvbVU5NEIyY3k2VWNGNWRUUmNTUTZxQ3gzd1FraThkalBCZ3JNd01CNkNjUVJYcU5JYXdDeXFua3RWUE5PT1lobWVFRTBpOUl1cm9LYWF2L2lsL2gwMWxLaFdRQy93RnA5U2E4TFROT3QvT200T2gwOEI2aGJQdjQ=
     delayedInitialization: 0
     cameraFocusModeSetting: 2
@@ -23,7 +23,7 @@ MonoBehaviour:
     modelTargetRecoWhileExtendedTracked: 1
     shareRecordingsInITunes: 0
     logLevel: 0
-    version: 10.0.2
+    version: 11.4.4
     eulaAcceptedVersions: '{"Values":["","11.4","0.0"]}'
   database:
     disableModelExtraction: 0

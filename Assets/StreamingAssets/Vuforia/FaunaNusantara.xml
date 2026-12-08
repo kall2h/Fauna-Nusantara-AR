@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="Bekantan" size="1.000000 1.400000" />
+    <ImageTarget name="BadakJawa" size="1.000000 1.400000" />
+    <ImageTarget name="Cendrawasih" size="1.000000 1.400000" />
+    <ImageTarget name="HarimauSumatera" size="1.000000 1.400000" />
+    <ImageTarget name="Komodo" size="1.000000 1.400000" />
+  </Tracking>
+</QCARConfig>
