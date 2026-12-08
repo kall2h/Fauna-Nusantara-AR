@@ -1,0 +1,16 @@
+Title: Badak Jawa The Javan Rhinoceros
+URL: http://sketchfab.com/3d-models/badak-jawa-the-javan-rhinoceros-7bba3587aef84ed58116de4cb308b378
+Author: https://sketchfab.com/abimpradana.ap
+
+Vertices: 15013
+Polygons: 30009
+Animations: 1
+
+Download Date: 09/12/2026
+Download Format: FBX
+Download Path: C:\Users\ekall\Downloads\Compressed\3d_Ripper_Pro_v110b\Downloads\AbimProject\01- Badak.Jawa.The.Javan.Rhinoceros\
+Download File: 7bba3587aef84ed58116de4cb308b378.fbx
+
+Textures: 2
+#1: 1285db7b22f34cd3be7a79513c9757b7_RGB_badak jawa_base.png
+#2: f3a0ded9f65347b38c48fbce89105569_N_badak jawa_Normal map.png

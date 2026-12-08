@@ -1,0 +1,19 @@
+Title: Proboscis Monkey Primate
+URL: http://sketchfab.com/3d-models/proboscis-monkey-primate-59bacc282d2e461faf5afefe8dc1e881
+Author: https://sketchfab.com/Nyilonelycompany
+
+Vertices: 8040
+Polygons: 15964
+Animations: 7
+
+Download Date: 09/12/2026
+Download Format: FBX
+Download Path: C:\Users\ekall\Downloads\Compressed\3d_Ripper_Pro_v110b\Downloads\Nyilonelycompany\01- Proboscis.Monkey.Primate\
+Download File: 59bacc282d2e461faf5afefe8dc1e881.fbx
+
+Textures: 5
+#1: 06c40cca82894b99ac8c7a6036e1ea05_R_Proboscis_Monkey_4K_AO.png
+#2: 47fc41fbd91f4c9c9dca4fddf9c90bef_N_Proboscis_Monkey_4K_Normal.png
+#3: 91e523df860f4c5fb4e568e4befd81e0_RGB_Proboscis_Monkey_4K_Diffuse.png
+#4: b9980d78087147f39299637288fc6dbf_R_Proboscis_Monkey_4K_Metallic_Roughness.png
+#5: e7ec63d37e5e4d09824963d539ba5fa0_R_Proboscis_Monkey_4K_Specular.png

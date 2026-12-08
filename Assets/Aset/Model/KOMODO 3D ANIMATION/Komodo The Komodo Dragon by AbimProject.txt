@@ -1,0 +1,16 @@
+Title: Komodo The Komodo Dragon
+URL: http://sketchfab.com/3d-models/komodo-the-komodo-dragon-2c78fd6a8c9c4fc0a9b2d7a64ce9a8c5
+Author: https://sketchfab.com/abimpradana.ap
+
+Vertices: 22189
+Polygons: 44314
+Animations: 1
+
+Download Date: 09/12/2026
+Download Format: FBX
+Download Path: C:\Users\ekall\Downloads\Compressed\3d_Ripper_Pro_v110b\Downloads\AbimProject\02- Komodo.The.Komodo.Dragon\
+Download File: 2c78fd6a8c9c4fc0a9b2d7a64ce9a8c5.fbx
+
+Textures: 2
+#1: a6e58bd51aa94aeda6561ee8bdc980d8_RGB_Body_baseColor.png
+#2: d616eb24996c4c7da433f4d2deeebeee_N_Body_Normal_map.png
