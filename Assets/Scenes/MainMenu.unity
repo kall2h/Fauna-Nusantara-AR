@@ -1428,7 +1428,7 @@ MonoBehaviour:
   sceneMainMenu: MainMenu
   scenePanduan: Panduan
   sceneMiniKuis: MiniKuis
-  sceneAR: ARCamera
+  sceneAR: ARCamera2
 --- !u!114 &1193228272
 MonoBehaviour:
   m_ObjectHideFlags: 0

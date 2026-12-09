@@ -17,7 +17,7 @@ public class MainMenuController : MonoBehaviour
     public string sceneMainMenu = "MainMenu";
     public string scenePanduan = "Panduan";
     public string sceneMiniKuis = "MiniKuis";
-    public string sceneAR = "ARCamera";
+    public string sceneAR = "ARCamera2";
 
     private void Start()
     {
