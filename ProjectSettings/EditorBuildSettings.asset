@@ -6,8 +6,17 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/SamplesResources/Scenes/0-Main.unity
-    guid: a09cb257d566c489595b16ab37547666
+    path: Assets/Scenes/MainMenu.unity
+    guid: 27dda2bfa683dbb48bfd594a1e30ab01
+  - enabled: 1
+    path: Assets/Scenes/Panduan.unity
+    guid: f7d380544f26bb34a93285eb2bcc0248
+  - enabled: 1
+    path: Assets/Scenes/MiniKuis.unity
+    guid: 22acb990e5941ff4fb2a003d472e5984
+  - enabled: 1
+    path: Assets/Scenes/ARCamera.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f,
       type: 2}
