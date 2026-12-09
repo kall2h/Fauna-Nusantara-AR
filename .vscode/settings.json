@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "FAUNA-NUSANTARA.slnx"
+    "dotnet.defaultSolution": "Fauna-Nusantara-AR.slnx"
 }
